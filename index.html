@@ -5,129 +5,184 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Website Pribadi Saya</title>
+    <title>Widia Ulva | My Portfolio</title>
 
-    <!-- Menghubungkan file CSS -->
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- Header -->
-    <header>
-        <h1>Selamat Datang di Website Saya</h1>
-        <p>Halo! Nama saya Widia Ulva.</p>
-        <p>Selamat datang di website pribadi saya!</p>
-    </header>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">Widia<span>.</span></div>
 
-    <!-- Navigasi -->
-    <nav>
-        <a href="#tentang">Tentang Saya</a>
-        <a href="#hobi">Hobi</a>
-        <a href="#website">Favorit</a>
-        <a href="#kontak">Kontak</a>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#hobby">Hobby</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
     </nav>
 
-    <div class="container">
+    <!-- Hero -->
+    <section class="hero" id="home">
 
-        <!-- Tentang Saya -->
-        <section id="tentang">
-            <h2>Tentang Saya</h2>
+        <div class="hero-text">
+            <p class="welcome">WELCOME TO MY WEBSITE</p>
+
+            <h1>Hello, I'm <span>Widia Ulva</span></h1>
+
+            <h3>Student | Language Learner | Creative Person</h3>
+
             <p>
-                Halo semuanya! Perkenalkan nama saya Widia Ulva.
-                Saya adalah seorang mahasiswa yang sedang belajar
-                dan mengembangkan kemampuan di bidang teknologi
-                dan pengembangan website.
+                Selamat datang di website pribadi saya.
+                Saya senang belajar hal baru, mengenal berbagai
+                bahasa, membaca novel, dan mengembangkan kreativitas.
             </p>
-        </section>
 
-        <!-- Hobi -->
-        <section id="hobi">
-            <h2>Hobi Saya</h2>
+            <a href="#about" class="btn">Explore More</a>
+        </div>
 
-            <div class="hobi">
-                <div class="hobi-item">📚 Membaca</div>
-                <div class="hobi-item">🌍 Belajar Bahasa</div>
-                <div class="hobi-item">🎨 Mendesain</div>
+        <div class="hero-image">
+            <div class="image-circle">
+                <img src="https://placehold.co/400x450/f5dce8/8d5475?text=My+Photo"
+                     alt="Foto Widia">
             </div>
-        </section>
+        </div>
 
-        <!-- Website Favorit -->
-        <section id="website">
-            <h2>Website Favorit Saya</h2>
+    </section>
 
-            <p>
-                Berikut adalah salah satu website favorit
-                yang sering saya kunjungi:
-            </p>
+    <!-- About -->
+    <section class="about" id="about">
 
-            <br>
+        <h2>About <span>Me</span></h2>
 
-            <a class="website-link"
-               href="https://github.com/"
-               target="_blank">
-                Kunjungi GitHub
-            </a>
-        </section>
+        <div class="about-content">
 
-        <!-- Foto Profil -->
-        <section class="foto">
-            <h2>Foto Saya</h2>
+            <div class="about-card">
+                <h3>Who Am I?</h3>
 
-            <img
-                src="witia.jpeg"
-                alt="Foto Profil">
+                <p>
+                    Nama saya Widia Ulva. Saya merupakan mahasiswa
+                    Universitas Hamzanwadi. Saya memiliki ketertarikan
+                    terhadap bahasa asing, teknologi, dan dunia kreatif.
+                    Saya percaya bahwa setiap pengalaman merupakan
+                    kesempatan untuk belajar dan berkembang.
+                </p>
+            </div>
 
-            <p>Foto profil pribadi saya</p>
-        </section>
+            <div class="about-info">
+                <p><strong>Nama:</strong> Widia Ulva</p>
+                <p><strong>Status:</strong> Mahasiswa</p>
+                <p><strong>Universitas:</strong> Universitas Hamzanwadi</p>
+                <p><strong>Minat:</strong> Bahasa dan Kreativitas</p>
+            </div>
 
-        <!-- Kontak -->
-        <section id="kontak">
-            <h2>Hubungi Saya</h2>
+        </div>
+    </section>
 
-            <form id="contactForm">
+    <!-- Hobby -->
+    <section class="hobby" id="hobby">
 
-                <input type="text"
-                       id="nama"
-                       placeholder="Masukkan nama Anda"
-                       required>
+        <h2>My <span>Hobbies</span></h2>
 
-                <input type="email"
-                       id="email"
-                       placeholder="Masukkan email Anda"
-                       required>
+        <p class="subtitle">
+            Beberapa hal yang saya sukai dalam kehidupan sehari-hari.
+        </p>
 
-                <textarea id="pesan"
-                          placeholder="Tulis pesan Anda"
-                          rows="4"
-                          required></textarea>
+        <div class="hobby-container">
 
-                <button type="submit">Kirim Pesan</button>
+            <div class="hobby-card">
+                <div class="icon">📖</div>
+                <h3>Reading</h3>
+                <p>Saya suka membaca novel online, terutama genre fantasi.</p>
+            </div>
 
-            </form>
-        </section>
+            <div class="hobby-card">
+                <div class="icon">🌏</div>
+                <h3>Learning Languages</h3>
+                <p>Saya tertarik mempelajari bahasa Inggris, Jepang, dan Mandarin.</p>
+            </div>
 
-    </div>
+            <div class="hobby-card">
+                <div class="icon">🎨</div>
+                <h3>Designing</h3>
+                <p>Saya senang membuat desain dan mencoba ide kreatif baru.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Education -->
+    <section class="education" id="education">
+
+        <h2>My <span>Education</span></h2>
+
+        <div class="education-box">
+
+            <div class="education-item">
+                <div class="dot"></div>
+                <h3>Universitas Hamzanwadi</h3>
+                <p>Higher Education</p>
+                <small>English Education</small>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+
+        <h2>Contact <span>Me</span></h2>
+
+        <p class="subtitle">
+            Silakan tinggalkan pesan melalui formulir berikut.
+        </p>
+
+        <form id="contactForm">
+
+            <input type="text" id="nama"
+                   placeholder="Your Name" required>
+
+            <input type="email" id="email"
+                   placeholder="Your Email" required>
+
+            <textarea id="pesan"
+                      placeholder="Your Message"
+                      rows="5" required></textarea>
+
+            <button type="submit" class="btn">
+                Send Message
+            </button>
+
+        </form>
+    </section>
 
     <!-- Footer -->
     <footer>
-        <p>© 2026 Widia Ulva. All Rights Reserved.</p>
-        <p>Website Pribadi Saya</p>
+        <h3>Widia<span>.</span></h3>
+
+        <p>Thank you for visiting my personal website!</p>
+
+        <p class="copyright">
+            © 2026 Widia Ulva. All Rights Reserved.
+        </p>
     </footer>
 
     <!-- JavaScript -->
     <script>
-        document.getElementById("contactForm")
-        .addEventListener("submit", function(event) {
+        const form = document.getElementById("contactForm");
+
+        form.addEventListener("submit", function(event) {
 
             event.preventDefault();
 
             const nama = document.getElementById("nama").value;
 
-            alert("Terima kasih " + nama +
-                  ", pesan Anda berhasil diisi!");
+            alert("Thank you, " + nama + "! Your message has been received.");
 
-            this.reset();
+            form.reset();
         });
     </script>
 
