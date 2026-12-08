@@ -32,12 +32,12 @@ body {
 .logo {
     font-size: 28px;
     font-weight: bold;
-    color: #b85b8b;
+    color: #ca1919;
 }
 
 .logo span,
 footer span {
-    color: #e99abb;
+    color: #bd1a1a;
 }
 
 .navbar ul {
@@ -54,7 +54,7 @@ footer span {
 }
 
 .navbar ul li a:hover {
-    color: #d77ca5;
+    color: #c11919;
 }
 
 /* HERO */
@@ -73,7 +73,7 @@ footer span {
 }
 
 .welcome {
-    color: #bc6590;
+    color: #bb1818;
     font-weight: bold;
     letter-spacing: 3px;
     margin-bottom: 18px;
@@ -85,13 +85,13 @@ footer span {
 }
 
 .hero h1 span {
-    color: #c66b98;
+    color: #b81515;
 }
 
 .hero h3 {
     font-size: 19px;
     margin-bottom: 20px;
-    color: #80536e;
+    color: #c51212;
 }
 
 .hero-text > p:not(.welcome) {
@@ -101,7 +101,7 @@ footer span {
 
 .btn {
     display: inline-block;
-    background: #c66b98;
+    background: #d11515;
     color: white;
     border: none;
     padding: 13px 27px;
@@ -113,7 +113,7 @@ footer span {
 }
 
 .btn:hover {
-    background: #995073;
+    background: #cb1212;
     transform: translateY(-3px);
 }
 
@@ -121,7 +121,7 @@ footer span {
 .image-circle {
     width: 320px;
     height: 370px;
-    background: #edc4d9;
+    background: #b71515;
     border-radius: 48% 48% 20% 20%;
     overflow: hidden;
     box-shadow: 0 10px 30px rgba(170, 93, 133, 0.2);
@@ -145,13 +145,13 @@ section h2 {
 }
 
 section h2 span {
-    color: #c66b98;
+    color: #cb1414;
 }
 
 .subtitle {
     text-align: center;
     margin-bottom: 35px;
-    color: #896f80;
+    color: #bb1515;
 }
 
 /* ABOUT */
@@ -172,7 +172,7 @@ section h2 span {
 
 .about-card h3 {
     margin-bottom: 15px;
-    color: #bc6590;
+    color: #cb1313;
 }
 
 .about-card p {
@@ -215,7 +215,7 @@ section h2 span {
 }
 
 .hobby-card h3 {
-    color: #bc6590;
+    color: #d71919;
     margin-bottom: 12px;
 }
 
@@ -227,7 +227,7 @@ section h2 span {
 .education-box {
     max-width: 650px;
     margin: auto;
-    border-left: 3px solid #d78bad;
+    border-left: 3px solid #c13131;
     padding-left: 30px;
 }
 
@@ -240,7 +240,7 @@ section h2 span {
 }
 
 .education-item h3 {
-    color: #bc6590;
+    color: #d81515;
     margin-bottom: 10px;
 }
 
@@ -252,7 +252,7 @@ section h2 span {
     position: absolute;
     width: 15px;
     height: 15px;
-    background: #c66b98;
+    background: #a70a0a;
     border-radius: 50%;
     left: -39px;
     top: 30px;
@@ -273,7 +273,7 @@ section h2 span {
     width: 100%;
     padding: 15px;
     margin-bottom: 18px;
-    border: 1px solid #ead4e0;
+    border: 1px solid #f13030;
     border-radius: 10px;
     outline: none;
     background: white;
@@ -281,7 +281,7 @@ section h2 span {
 
 .contact input:focus,
 .contact textarea:focus {
-    border-color: #c66b98;
+    border-color: #ab1212;
 }
 
 /* FOOTER */
@@ -303,7 +303,7 @@ footer p {
 
 .copyright {
     font-size: 13px;
-    color: #d9c6d2;
+    color: #a02020;
     margin-top: 20px;
 }
 
