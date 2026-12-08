@@ -1,299 +1,135 @@
+
 <!DOCTYPE html>
 <html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <tittle>Welcome to my website</tittle>>
 
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family:'Segoe UI', sans-serif;
-        }
+    <title>Website Pribadi Saya</title>
 
-        body {
-            background: linear-gradient(135deg, #dceeff, #f8fbff);
-            color: #26354a;
-            min-height: 100vh;
-        }
+    <!-- Menghubungkan file CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
 
-        /* NAVBAR */
-        nav {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 20px 8%;
-            background: white;
-            box-shadow: 0 3px 15px rgba(0,0,0,0.05);
-        }
+<body>
 
-        nav h2 {
-            color: #2878bd;
-        }
+    <!-- Header -->
+    <header>
+        <h1>Selamat Datang di Website Saya</h1>
+        <p>Halo! Nama saya Widia Ulva.</p>
+        <p>Selamat datang di website pribadi saya!</p>
+    </header>
 
-        nav a {
-            text-decoration: none;
-            color: #40536a;
-            margin-left: 20px;
-            font-wigth: 600;
-        }
-
-        nav a:hover {
-            color: #168bd2;
-        }
-
-        /* CONATINER */
-        .container {
-            max-width: 950px;
-            margin: 55px auto;
-            padding: 40px;
-            background: white;
-            border-radius: 25px;
-            box-shadow: 0 10px 35px rgba(45, 100, 150, 0.12);
-            text-align: center;
-        }
-
-        /* PROFILE */
-        .profile img {
-            width: 170px;
-            height: 190px;
-            object-fit: cover;
-            border-radius: 20px;
-            border: 5px solid #d9edff;
-            margin: 25px 0;
-        }
-
-        .profile h1 {
-            color: #2878bd;
-            font-size: 30px;
-            margin-bottom: 12px;
-        }
-
-        .profile p {
-            color: #64748b;
-            line-height: 1.8;
-        }
-
-        .subtitle {
-            display: inline-block;
-            background: #e5f3ff;
-            color: #2878bd;
-            padding: 8px 18px;
-            border-radius: 20px;
-            margin-top: 15px;
-            font-size: 14px;
-        }
-
-        /* SECTION */
-        ssection {
-            margin-top: 40px;
-        }
-
-        section h2 {
-            color: #2878bd;
-            margin-bottom: 20px;
-        }
-        
-        /* INTEREST */
-        .interest {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 15px;
-        }
-
-        .interest-card {
-            background: #eff7ff;
-            padding: 25px 12px;
-            border-radius: 15px;
-            transition: 0.3s;
-        }
-
-        .interest-card:hover {
-            tranform: transLateY(-7px);
-            background: #dceeff;
-        }
-
-        .interest-card span {
-            font-size: 30px;
-        }
-
-        .interest-card h3 {
-            margin-top: 10px;
-            color: #2878bd;
-            font-size: 16px;
-        }
-
-        /* FAVORITE WEBSITE */
-        .favorite {
-            background: #f4f9ff;
-            padding: 25px;
-            border-radius: 15px;
-        }
-
-        favorite a {
-            display: inline-block;
-            padding: 12px 25px;
-            background: #2878bd;
-            color: white;
-            text-decoration: none;
-            border-radius: 25px;
-            transition: 0.3s;
-        }
-
-        .favorite a:hover {
-            background: #155b96;
-        }
-
-        /* CONTACT */
-        .contact p {
-            color: #64748b;
-            margin-bottom: 20px;
-        }
-
-        .contact a { 
-            display: inline-block;
-            background: #2878bd;
-            color: white;
-            padding: 12px 30px;
-            border-radius: 25px;
-            text-decoration: none;
-        }
-
-        /* FOTTER */
-        fotter {
-            text-align: center;
-            padding: 25px;
-            color: #718096;
-            font-size: 14px;
-        }
-
-        /* RENPONSIVE */
-        @media (max-width: 600px) {
-            nav {
-                flex-direction: column;
-                gap: 13px;
-            }
-
-            nav a {
-                margin: 0 7px;
-                font-size: 13px;
-            }
-
-            .container {
-                margin: 25px 15px;
-                padding: 25px 18px;
-            }
-
-            .interest {
-                grid-template-columns: 1fr;
-            }
-
-            .profile h1 {
-                font-size: 24px;
-            }
-        }
-      </style>
-    </head>
-
-    <body>
-
-        <!-- NAVBAR -->
+    <!-- Navigasi -->
     <nav>
-        <h2>My Website</h2>
-
-        <div>
-            <a href="#home">Home</a>
-            <a href="#minat">Minat</a>
-            <a href="#kontak">Kontak</a>
-        </div>
+        <a href="#tentang">Tentang Saya</a>
+        <a href="#hobi">Hobi</a>
+        <a href="#website">Favorit</a>
+        <a href="#kontak">Kontak</a>
     </nav>
 
-    <!-- PROFILE -->
-    <div class="container" id="home">
+    <div class="container">
 
-        <div class="profile">
-            <span class="subtitle">WELCOME TO MY WEBSITE</span>
-
-            <h1>Halo, Selamat Datang!</h1>
-
-            <img src="witia.jpeg" alt="Foto Profil Saya">
-
-            <h2>Witia Dewi</h2>
-
+        <!-- Tentang Saya -->
+        <section id="tentang">
+            <h2>Tentang Saya</h2>
             <p>
-                Halo! Nama saya Witia Dewi.
-                Saya sedang belajar pengembangan web.
-                Saya saya juga senang mempelajari bahasa asing,
-                saya juga bisa berbicara dalam beberapa bahasa.
+                Halo semuanya! Perkenalkan nama saya Widia Ulva.
+                Saya adalah seorang mahasiswa yang sedang belajar
+                dan mengembangkan kemampuan di bidang teknologi
+                dan pengembangan website.
             </p>
-        </div>
+        </section>
 
-        <!-- INTEREST -->
-        <section id="minat">
-            <h2>✨ Minat Saya</h2>
+        <!-- Hobi -->
+        <section id="hobi">
+            <h2>Hobi Saya</h2>
 
-            <div class="interest">
-
-                <div class="interest-card">
-                    <span>💻</span>
-                    <h3>Pemrograman</h3>
-                    <p>Belajar membuat website.</p>
-                </div>
-
-                <div class="interest-card">
-                    <span>🚀</span>
-                    <h3>languages</h3>
-                    <p>Mengenal bahasa asing.</p>
-                </div>
-
-                <div class="interest-card">
-                    <span>🎵</span>
-                    <h3>Musik</h3>
-                    <p>Mendengarkan musik favorit.</p>
-                </div>
-
+            <div class="hobi">
+                <div class="hobi-item">📚 Membaca</div>
+                <div class="hobi-item">🌍 Belajar Bahasa</div>
+                <div class="hobi-item">🎨 Mendesain</div>
             </div>
         </section>
 
-        <!-- FAVORITE WEBSITE -->
-        <section>
-            <h2>🌐 Situs Web Favorit Saya</h2>
-
-            <div class="favorite">
-                <p style="margin-bottom: 15px;">
-                    Salah satu platform favorit saya
-                    untuk belajar dan mengembangkan kemampuan coding.
-                </p>
-
-                <a href="https://github.com"
-                   target="_blank">
-                    Kunjungi GitHub ↗️
-                </a>
-            </div>
-        </section>
-
-        <!-- CONTACT -->
-        <section class="contact" id="kontak">
-            <h2>📩 contact me</h2>
+        <!-- Website Favorit -->
+        <section id="website">
+            <h2>Website Favorit Saya</h2>
 
             <p>
-                Terima kasih telah mengunjungi website pribadi saya.
-                see you!
+                Berikut adalah salah satu website favorit
+                yang sering saya kunjungi:
             </p>
 
-            <a href="mailto:satsunikarasukikara@gmail.com">
-                Hubungi Saya
+            <br>
+
+            <a class="website-link"
+               href="https://github.com/"
+               target="_blank">
+                Kunjungi GitHub
             </a>
+        </section>
+
+        <!-- Foto Profil -->
+        <section class="foto">
+            <h2>Foto Saya</h2>
+
+            <img
+                src="witia.jpeg"
+                alt="Foto Profil">
+
+            <p>Foto profil pribadi saya</p>
+        </section>
+
+        <!-- Kontak -->
+        <section id="kontak">
+            <h2>Hubungi Saya</h2>
+
+            <form id="contactForm">
+
+                <input type="text"
+                       id="nama"
+                       placeholder="Masukkan nama Anda"
+                       required>
+
+                <input type="email"
+                       id="email"
+                       placeholder="Masukkan email Anda"
+                       required>
+
+                <textarea id="pesan"
+                          placeholder="Tulis pesan Anda"
+                          rows="4"
+                          required></textarea>
+
+                <button type="submit">Kirim Pesan</button>
+
+            </form>
         </section>
 
     </div>
 
-    <!-- FOOTER -->
+    <!-- Footer -->
     <footer>
-        <p>© 2026 My Personal Website | Dibuat dengan ❤️</p>
+        <p>© 2026 Widia Ulva. All Rights Reserved.</p>
+        <p>Website Pribadi Saya</p>
     </footer>
+
+    <!-- JavaScript -->
+    <script>
+        document.getElementById("contactForm")
+        .addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            const nama = document.getElementById("nama").value;
+
+            alert("Terima kasih " + nama +
+                  ", pesan Anda berhasil diisi!");
+
+            this.reset();
+        });
+    </script>
 
 </body>
 </html>

@@ -1,0 +1,167 @@
+
+/* Pengaturan dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f6fb;
+    color: #333;
+}
+
+/* Header */
+header {
+    background: linear-gradient(135deg, #6c63ff, #9b8cff);
+    color: white;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+header h1 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+header p {
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+/* Navigasi */
+nav {
+    background: white;
+    padding: 18px;
+    text-align: center;
+    box-shadow: 0 2px 8px #ddd;
+}
+
+nav a {
+    color: #6c63ff;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #333;
+}
+
+/* Container */
+.container {
+    width: 85%;
+    max-width: 1000px;
+    margin: 35px auto;
+}
+
+/* Section */
+section {
+    background: white;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #ddd;
+}
+
+/* Judul */
+h2 {
+    color: #6c63ff;
+    margin-bottom: 20px;
+}
+
+/* Bagian Hobi */
+.hobi {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.hobi-item {
+    background: #eeecff;
+    color: #5c52d6;
+    padding: 20px;
+    border-radius: 10px;
+    flex: 1;
+    min-width: 130px;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* Foto Profil */
+.foto {
+    text-align: center;
+}
+
+.foto img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #9b8cff;
+    margin-bottom: 15px;
+}
+
+/* Tombol Website */
+.website-link {
+    display: inline-block;
+    background: #6c63ff;
+    color: white;
+    padding: 12px 22px;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+.website-link:hover {
+    background: #4940c9;
+}
+
+/* Form Kontak */
+form input,
+form textarea {
+    width: 100%;
+    padding: 13px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+}
+
+form button {
+    background: #6c63ff;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background: #4940c9;
+}
+
+/* Footer */
+footer {
+    background: #29264d;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    margin-top: 40px;
+}
+
+/* Tampilan Mobile */
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 27px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 7px;
+    }
+
+    .container {
+        width: 92%;
+    }
+}
