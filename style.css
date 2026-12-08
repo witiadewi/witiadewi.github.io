@@ -1,5 +1,8 @@
 
-/* RESET */
+/* =========================
+   RESET & GENERAL
+========================= */
+
 * {
     margin: 0;
     padding: 0;
@@ -12,32 +15,49 @@ html {
 }
 
 body {
-    background: #fff9fc;
-    color: #493746;
+    background: #faf7f4;
+    color: #39272a;
 }
 
-/* NAVBAR */
+/* =========================
+   COLOR THEME
+========================= */
+
+:root {
+    --burgundy: #800020;
+    --maroon: #570019;
+    --wine: #a52a46;
+    --cream: #faf7f4;
+    --white: #ffffff;
+    --light: #f2e7e5;
+    --text: #39272a;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
 .navbar {
     display: flex;
     justify-content: space-between;
     align-items: center;
     padding: 22px 8%;
-    background: white;
+    background: var(--white);
     position: sticky;
     top: 0;
     z-index: 100;
-    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    box-shadow: 0 2px 12px rgba(0,0,0,0.07);
 }
 
 .logo {
     font-size: 28px;
     font-weight: bold;
-    color: #ca1919;
+    color: var(--burgundy);
 }
 
 .logo span,
 footer span {
-    color: #bd1a1a;
+    color: var(--wine);
 }
 
 .navbar ul {
@@ -48,23 +68,30 @@ footer span {
 
 .navbar ul li a {
     text-decoration: none;
-    color: #493746;
+    color: var(--text);
     font-weight: 600;
     transition: 0.3s;
 }
 
 .navbar ul li a:hover {
-    color: #c11919;
+    color: var(--wine);
 }
 
-/* HERO */
+/* =========================
+   HERO SECTION
+========================= */
+
 .hero {
     min-height: 570px;
     display: flex;
     align-items: center;
     justify-content: space-between;
     padding: 70px 10%;
-    background: linear-gradient(120deg, #fff0f6, #f7e9ff);
+    background: linear-gradient(
+        120deg,
+        #f2e7e5,
+        #e7d3d2
+    );
     gap: 40px;
 }
 
@@ -73,7 +100,7 @@ footer span {
 }
 
 .welcome {
-    color: #bb1818;
+    color: var(--burgundy);
     font-weight: bold;
     letter-spacing: 3px;
     margin-bottom: 18px;
@@ -85,13 +112,13 @@ footer span {
 }
 
 .hero h1 span {
-    color: #b81515;
+    color: var(--burgundy);
 }
 
 .hero h3 {
     font-size: 19px;
     margin-bottom: 20px;
-    color: #c51212;
+    color: #754451;
 }
 
 .hero-text > p:not(.welcome) {
@@ -99,9 +126,11 @@ footer span {
     margin-bottom: 28px;
 }
 
+/* BUTTON */
+
 .btn {
     display: inline-block;
-    background: #d11515;
+    background: var(--burgundy);
     color: white;
     border: none;
     padding: 13px 27px;
@@ -113,18 +142,21 @@ footer span {
 }
 
 .btn:hover {
-    background: #cb1212;
+    background: var(--maroon);
     transform: translateY(-3px);
 }
 
-/* HERO IMAGE */
+/* =========================
+   HERO IMAGE
+========================= */
+
 .image-circle {
     width: 320px;
     height: 370px;
-    background: #b71515;
+    background: var(--burgundy);
     border-radius: 48% 48% 20% 20%;
     overflow: hidden;
-    box-shadow: 0 10px 30px rgba(170, 93, 133, 0.2);
+    box-shadow: 0 10px 30px rgba(128, 0, 32, 0.2);
 }
 
 .image-circle img {
@@ -133,7 +165,10 @@ footer span {
     object-fit: cover;
 }
 
-/* GENERAL SECTION */
+/* =========================
+   GENERAL SECTION
+========================= */
+
 section:not(.hero) {
     padding: 75px 10%;
 }
@@ -145,16 +180,19 @@ section h2 {
 }
 
 section h2 span {
-    color: #cb1414;
+    color: var(--burgundy);
 }
 
 .subtitle {
     text-align: center;
     margin-bottom: 35px;
-    color: #bb1515;
+    color: #80656b;
 }
 
-/* ABOUT */
+/* =========================
+   ABOUT SECTION
+========================= */
+
 .about-content {
     display: flex;
     gap: 30px;
@@ -164,15 +202,15 @@ section h2 span {
 .about-card,
 .about-info {
     flex: 1;
-    background: white;
+    background: var(--white);
     padding: 30px;
     border-radius: 15px;
-    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    box-shadow: 0 5px 20px rgba(87, 0, 25, 0.06);
 }
 
 .about-card h3 {
     margin-bottom: 15px;
-    color: #cb1313;
+    color: var(--burgundy);
 }
 
 .about-card p {
@@ -181,12 +219,15 @@ section h2 span {
 
 .about-info p {
     padding: 12px 0;
-    border-bottom: 1px solid #f1e3eb;
+    border-bottom: 1px solid var(--light);
 }
 
-/* HOBBY */
+/* =========================
+   HOBBY SECTION
+========================= */
+
 .hobby {
-    background: #fff0f6;
+    background: #f2e7e5;
 }
 
 .hobby-container {
@@ -197,16 +238,16 @@ section h2 span {
 
 .hobby-card {
     text-align: center;
-    background: white;
+    background: var(--white);
     padding: 35px 22px;
     border-radius: 18px;
     transition: 0.3s;
-    box-shadow: 0 5px 18px rgba(0,0,0,0.05);
+    box-shadow: 0 5px 18px rgba(87, 0, 25, 0.06);
 }
 
 .hobby-card:hover {
     transform: translateY(-8px);
-    box-shadow: 0 10px 25px rgba(190, 100, 145, 0.15);
+    box-shadow: 0 10px 25px rgba(128, 0, 32, 0.15);
 }
 
 .icon {
@@ -215,7 +256,7 @@ section h2 span {
 }
 
 .hobby-card h3 {
-    color: #d71919;
+    color: var(--burgundy);
     margin-bottom: 12px;
 }
 
@@ -223,24 +264,27 @@ section h2 span {
     line-height: 1.7;
 }
 
-/* EDUCATION */
+/* =========================
+   EDUCATION SECTION
+========================= */
+
 .education-box {
     max-width: 650px;
     margin: auto;
-    border-left: 3px solid #c13131;
+    border-left: 3px solid var(--burgundy);
     padding-left: 30px;
 }
 
 .education-item {
     position: relative;
-    background: white;
+    background: var(--white);
     padding: 25px;
     border-radius: 12px;
-    box-shadow: 0 5px 18px rgba(0,0,0,0.05);
+    box-shadow: 0 5px 18px rgba(87, 0, 25, 0.06);
 }
 
 .education-item h3 {
-    color: #d81515;
+    color: var(--burgundy);
     margin-bottom: 10px;
 }
 
@@ -252,15 +296,18 @@ section h2 span {
     position: absolute;
     width: 15px;
     height: 15px;
-    background: #a70a0a;
+    background: var(--burgundy);
     border-radius: 50%;
     left: -39px;
     top: 30px;
 }
 
-/* CONTACT */
+/* =========================
+   CONTACT SECTION
+========================= */
+
 .contact {
-    background: #fff0f6;
+    background: #f2e7e5;
 }
 
 .contact form {
@@ -273,20 +320,23 @@ section h2 span {
     width: 100%;
     padding: 15px;
     margin-bottom: 18px;
-    border: 1px solid #f13030;
+    border: 1px solid #dbc4c5;
     border-radius: 10px;
     outline: none;
-    background: white;
+    background: var(--white);
 }
 
 .contact input:focus,
 .contact textarea:focus {
-    border-color: #ab1212;
+    border-color: var(--burgundy);
 }
 
-/* FOOTER */
+/* =========================
+   FOOTER
+========================= */
+
 footer {
-    background: #493746;
+    background: var(--maroon);
     color: white;
     text-align: center;
     padding: 35px 20px;
@@ -303,11 +353,14 @@ footer p {
 
 .copyright {
     font-size: 13px;
-    color: #a02020;
+    color: #e5cbd1;
     margin-top: 20px;
 }
 
-/* RESPONSIVE */
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
 @media (max-width: 768px) {
 
     .navbar {
